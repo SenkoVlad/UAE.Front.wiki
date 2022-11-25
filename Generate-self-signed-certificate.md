@@ -1,4 +1,4 @@
-WINDOWS
+for WINDOWS
  
 To run this app localy on HTTPS protocol, perform the following instructions:
 1. install `https://chocolatey.org/`
